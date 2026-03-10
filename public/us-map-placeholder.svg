@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" role="img" aria-label="United States map placeholder">
+  <rect width="980" height="520" fill="#f7f7f7"/>
+  <!-- Continental US silhouette -->
+  <path d="M84 174l36-24 42-5 38 9 56-20 90 5 40 26 68-10 52 29 66-8 59 27 41 8 49 24 20 36-9 31 13 22-24 20-43-10-48 15-39-7-65 16-60-7-41 22-64-8-79 8-66-16-50 8-29-16-8-30-42-13-6-28 27-30-12-20 9-37z" fill="#de762f" stroke="#ffffff" stroke-width="4"/>
+
+  <!-- Approx internal boundaries -->
+  <g stroke="#ffffff" stroke-width="3" opacity="0.85">
+    <path d="M168 160v210"/>
+    <path d="M222 154v220"/>
+    <path d="M290 144v238"/>
+    <path d="M356 142v240"/>
+    <path d="M432 166v224"/>
+    <path d="M500 154v235"/>
+    <path d="M568 170v215"/>
+    <path d="M632 176v200"/>
+    <path d="M694 200v178"/>
+    <path d="M752 212v152"/>
+    <path d="M116 205h774"/>
+    <path d="M98 254h804"/>
+    <path d="M96 304h792"/>
+  </g>
+
+  <!-- Gray states/regions placeholders -->
+  <rect x="528" y="214" width="54" height="42" fill="#b7b7b7"/>
+  <rect x="586" y="228" width="56" height="40" fill="#b7b7b7"/>
+  <rect x="474" y="274" width="62" height="36" fill="#b7b7b7"/>
+  <rect x="430" y="304" width="58" height="34" fill="#b7b7b7"/>
+  <rect x="652" y="264" width="70" height="46" fill="#b7b7b7"/>
+
+  <!-- Alaska -->
+  <path d="M76 390l48 9 34-18 51 8 30 24-15 25-55 6-51-6-36-22z" fill="#de762f" stroke="#ffffff" stroke-width="4"/>
+  <!-- Hawaii -->
+  <ellipse cx="292" cy="440" rx="12" ry="7" fill="#de762f"/>
+  <ellipse cx="324" cy="448" rx="11" ry="7" fill="#de762f"/>
+  <ellipse cx="356" cy="456" rx="12" ry="7" fill="#de762f"/>
+</svg>

@@ -1,0 +1,293 @@
+.page {
+  min-height: 100vh;
+  background: #f3f1ef;
+  background-image: url("/bakbackground.png");
+  background-size: cover;
+  background-position: center top;
+  color: #1f2836;
+  font-family: "Wells Fargo Sans Regular", Arial, Helvetica, sans-serif;
+}
+
+.wordmark {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+}
+
+.wordmarkLogo {
+  display: block;
+  height: 46px;
+  width: auto;
+}
+
+
+.header {
+  background: #d7192d;
+  color: #fff;
+}
+
+.headerRow {
+  width: min(1600px, calc(100% - 28px));
+  margin: 0 auto;
+  min-height: 74px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 700;
+}
+
+.utility {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 16px;
+}
+
+.utility a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.utilityLink {
+  color: #fff;
+  text-decoration: none;
+}
+
+.enrollLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lockIcon {
+  width: 11px;
+  height: 10px;
+  border: 1.5px solid #fff;
+  border-radius: 2px;
+  position: relative;
+  display: inline-block;
+}
+
+.lockIcon::before {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 7px;
+  border: 1.5px solid #fff;
+  border-bottom: 0;
+  border-radius: 7px 7px 0 0;
+  left: 50%;
+  transform: translateX(-50%);
+  top: -8px;
+}
+
+.searchPill {
+  min-width: 138px;
+  min-height: 50px;
+  border-radius: 14px;
+  border: 0;
+  background: #fff;
+  color: #4c5667;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 0 16px;
+  font-size: 30px;
+}
+
+.searchPillIcon {
+  width: 20px;
+  height: 20px;
+  border: 3px solid #4e4e4e;
+  border-radius: 50%;
+  position: relative;
+}
+
+.searchPillIcon::after {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 3px;
+  background: #4e4e4e;
+  right: -8px;
+  bottom: -6px;
+  transform: rotate(44deg);
+}
+
+.goldLine {
+  height: 4px;
+  background: #efbe2a;
+}
+
+.centerWrap {
+  width: 60%px;
+  margin: 60px auto;
+  background: rgba(245, 245, 245, 0.95);
+  border-radius: 16px;
+  padding: 42px 0 44px;
+}
+
+.panel {
+  width: min(620px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.title {
+  margin: 0;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 66px;
+  font-weight: 400;
+  color: #1f2836;
+}
+
+.field {
+  margin-top: 22px;
+  border: 2px solid #bdb9b8;
+  border-radius: 42px;
+  background: #fff;
+  padding: 0 18px;
+  min-height: 86px;
+  display: flex;
+  align-items: center;
+}
+
+.field input {
+  width: 100%;
+  border: 0;
+  background: #dbe4f2;
+  color: #111c2b;
+  font-size: 40px;
+  padding: 8px 10px;
+  outline: none;
+}
+
+.passwordRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.showBtn {
+  border: 0;
+  background: transparent;
+  color: #453f98;
+  text-decoration: underline;
+  font-size: 45px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.clearBtn {
+  border: 0;
+  background: transparent;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid #6d6d6d;
+  color: #6d6d6d;
+  display: inline-grid;
+  place-items: center;
+  font-size: 26px;
+  line-height: 1;
+  padding: 0;
+  cursor: pointer;
+}
+
+.checkboxRow {
+  margin-top: 26px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 45px;
+  color: #303b4a;
+}
+
+.checkbox {
+  width: 34px;
+  height: 34px;
+}
+
+.helpText {
+  margin: 14px 0 0;
+  color: #6c6c6c;
+  font-size: 24px;
+  line-height: 1.3;
+}
+
+.signOnBtn {
+  margin: 40px auto 0;
+  min-width: 250px;
+  min-height: 78px;
+  border: 0;
+  border-radius: 999px;
+  background: #d6d1d3;
+  color: #aba6a8;
+  font-size: 50px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.signOnBtnEnabled {
+  background: #b7192b;
+  color: #fff;
+}
+
+.orText {
+  margin: 8px 0 0;
+  text-align: center;
+  font-size: 52px;
+}
+
+@media (max-width: 1000px) {
+  .panel {
+    width: calc(100% - 24px);
+  }
+
+  .title {
+    font-size: 42px;
+  }
+
+  .field {
+    min-height: 58px;
+  }
+
+  .field input {
+    font-size: 24px;
+  }
+
+  .showBtn,
+  .checkboxRow,
+  .signOnBtn,
+  .orText {
+    font-size: 24px;
+  }
+
+  .helpText {
+    font-size: 16px;
+  }
+
+  .searchPill {
+    font-size: 16px;
+    min-height: 44px;
+  }
+
+  .utility {
+    gap: 12px;
+    font-size: 13px;
+  }
+}
